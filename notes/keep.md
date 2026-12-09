@@ -44,15 +44,15 @@
 
   | 검색어 | 결과 | 결과 목록 |
   |---|---|---|
-  | `bread` | 6건 | Bagel · Black bread · 블로그 글 4개 |
-  | `soda` | 4건 | Bammy · 블로그 글 3개 |
+  | `bread` | 5건 | Black bread · 블로그 글 4개 |
+  | `soda` | 3건 | 블로그 글 3개 |
   | `Iceland` | 7건 | |
   | `yeast` | 1건 | |
   | `baguette` | 1건 | |
   | `London`, `xyzzy` | 0건 | "No results found" |
   | 빈 검색어 | 0건 | "You didn't search for anything!" |
 
-  ※ 지난 시도에서는 Wagtail 8.1로 올린 뒤 `bread`에서 Bagel이, `soda`에서 Bammy가 빠졌다. 가장 깨지기 쉬운 항목이다
+  ※ 레거시는 `bread`에 Bagel, `soda`에 Bammy도 냈다(6건 · 4건). 번호가 같은 이미지를 빵 페이지로 잘못 이은 레거시 버그라 따르지 않기로 정했다(`notes/problems.md` 「P8」, 2026-12-09). 기대값 `tests/golden/search.json`도 이에 맞춰 사람이 고쳤다
 
 ## 6. 문의 — 문의를 보내면 감사 화면이 뜬다
 - [ ] `/contact-us/`에 폼 필드 5개가 나온다: subject, your_name, your_email, purpose(드롭다운: Comment/Question/Feedback), body

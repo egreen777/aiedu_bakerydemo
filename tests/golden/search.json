@@ -58,13 +58,8 @@
   ]
  },
  "bread": {
-  "message": "You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "message": "You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
   "results": [
-   [
-    "Bread",
-    "/breads/bagel/",
-    "Bagel"
-   ],
    [
     "Bread",
     "/breads/black-bread/",
@@ -93,13 +88,8 @@
   ]
  },
  "soda": {
-  "message": "You searched for “soda” Bread Bammy Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+  "message": "You searched for “soda” Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
   "results": [
-   [
-    "Bread",
-    "/breads/bammy/",
-    "Bammy"
-   ],
    [
     "Blog post:",
     "/blog/bread-circuses/",

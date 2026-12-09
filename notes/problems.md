@@ -135,6 +135,19 @@
   - 기능 테스트 중 `SearchTests`가 통과한다
   - 브라우저에서 `bread`와 `soda`를 검색해 Bagel과 Bammy가 보이는지 본다
 
+#### 원인 분석 추천안
+- 원인: 레거시(Wagtail 2.16) 검색의 버그다. 이미지와 페이지를 구분하지 않고 번호만으로 결과를 이었다
+  - 이미지 "Rye Bread"(id 39)가 `bread`에 맞자 같은 번호의 빵 페이지 Bagel(id 39)이 결과에 들어갔다
+  - 이미지 "Baking Soda"(id 42)가 `soda`에 맞자 같은 번호의 빵 페이지 Bammy(id 42)가 결과에 들어갔다
+  - 근거: `data/bakerydemodb.before-upgrade`의 `wagtailsearch_indexentry_fts`를 읽기 전용으로 조회. `bread`에 맞는 항목은 이미지 39, `soda`는 이미지 42였다. Bagel과 Bammy의 색인 항목(제목만 있고 본문은 빈 값)에는 그 단어가 없다
+  - 2.16의 어느 코드가 번호만으로 이었는지는 열어 보지 않았다(추측)
+  - Wagtail 8.1에서 `update_index`로 색인을 다시 만든 뒤에도 Bagel과 Bammy는 나오지 않는다. 이것이 올바른 결과다
+- 추천 방법과 이유: **A. 고치지 않는다**(사람이 2026-12-09에 정함). 버그를 흉내 내는 코드(B)는 번호가 우연히 겹쳐 생긴 틀린 결과를 굳힌다
+- 바꿀 파일: 없음(앱 코드)
+- 건드리지 않을 파일: `bakerydemo/search/views.py` · `bakerydemo/breads/models.py` · `tests/` 전부(기대값을 바꿀지는 사람이 정한다)
+- 함께 영향받는 기능: 5(검색)만. 다른 검색어 6개(`Iceland` · `yeast` · `baguette` · `London` · `xyzzy` · 빈 검색어)는 레거시와 같다
+- 영향 요약: 새 판에서 `bread`는 5건, `soda`는 3건이 되며, 기대값을 바꾸기 전까지 기능 테스트 중 검색 하나가 실패한다
+
 ### P9. 실제 DB를 새 판으로 마이그레이션해야 한다
 - 근거 (gap R4)
   - StreamField: `bakerydemo/base/models.py:124,174,306,350`, `bakerydemo/blog/models.py:70`, `bakerydemo/breads/models.py:101`, `bakerydemo/locations/models.py:142`
