@@ -1,0 +1,134 @@
+{
+ "": {
+  "message": "You didn’t search for anything!",
+  "results": []
+ },
+ "Iceland": {
+  "message": "You searched for “Iceland” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Great Icelandic Baking Show",
+  "results": [
+   [
+    "Location:",
+    "/locations/new-york/",
+    "Hof"
+   ],
+   [
+    "Location:",
+    "/locations/reykjavik/",
+    "Reykjavik"
+   ],
+   [
+    "Location:",
+    "/locations/london/",
+    "Vik"
+   ],
+   [
+    "Location:",
+    "/locations/wellington/",
+    "Selfoss"
+   ],
+   [
+    "Location:",
+    "/locations/hofn/",
+    "Höfn"
+   ],
+   [
+    "Location:",
+    "/locations/akranes/",
+    "Akranes"
+   ],
+   [
+    "Blog post:",
+    "/blog/icelandic-baking/",
+    "The Great Icelandic Baking Show"
+   ]
+  ]
+ },
+ "London": {
+  "message": "No results found",
+  "results": []
+ },
+ "baguette": {
+  "message": "You searched for “baguette” Bread Baguette",
+  "results": [
+   [
+    "Bread",
+    "/breads/baguette-french-stick-french-bread/",
+    "Baguette"
+   ]
+  ]
+ },
+ "bread": {
+  "message": "You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "results": [
+   [
+    "Bread",
+    "/breads/bagel/",
+    "Bagel"
+   ],
+   [
+    "Bread",
+    "/breads/black-bread/",
+    "Black bread"
+   ],
+   [
+    "Blog post:",
+    "/blog/bread-circuses/",
+    "Bread and Circuses"
+   ],
+   [
+    "Blog post:",
+    "/blog/icelandic-baking/",
+    "The Great Icelandic Baking Show"
+   ],
+   [
+    "Blog post:",
+    "/blog/joy-baking-soda/",
+    "The Joy of (Baking) Soda"
+   ],
+   [
+    "Blog post:",
+    "/blog/sliced-bread/",
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ]
+ },
+ "soda": {
+  "message": "You searched for “soda” Bread Bammy Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+  "results": [
+   [
+    "Bread",
+    "/breads/bammy/",
+    "Bammy"
+   ],
+   [
+    "Blog post:",
+    "/blog/bread-circuses/",
+    "Bread and Circuses"
+   ],
+   [
+    "Blog post:",
+    "/blog/icelandic-baking/",
+    "The Great Icelandic Baking Show"
+   ],
+   [
+    "Blog post:",
+    "/blog/joy-baking-soda/",
+    "The Joy of (Baking) Soda"
+   ]
+  ]
+ },
+ "xyzzy": {
+  "message": "No results found",
+  "results": []
+ },
+ "yeast": {
+  "message": "You searched for “yeast” Blog post: Tracking Wild Yeast",
+  "results": [
+   [
+    "Blog post:",
+    "/blog/wild-yeast/",
+    "Tracking Wild Yeast"
+   ]
+  ]
+ }
+}

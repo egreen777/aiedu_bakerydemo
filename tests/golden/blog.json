@@ -1,0 +1,112 @@
+{
+ "index": [
+  "The Great Icelandic Baking Show",
+  "Desserts with Benefits",
+  "Bread and Circuses",
+  "The Joy of (Baking) Soda",
+  "The Greatest Thing Since Sliced Bread",
+  "Tracking Wild Yeast"
+ ],
+ "tags": {
+  "/blog/tags/baking": {
+   "label": "baking",
+   "posts": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/baking/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/dessert": {
+   "label": "dessert",
+   "posts": [
+    "Desserts with Benefits"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/dessert/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/fermentation": {
+   "label": "fermentation",
+   "posts": [
+    "Tracking Wild Yeast",
+    "The Great Icelandic Baking Show"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/fermentation/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/fire": {
+   "label": "fire",
+   "posts": [
+    "Bread and Circuses"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/fire/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/grain": {
+   "label": "grain",
+   "posts": [
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/grain/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/sandwich": {
+   "label": "sandwich",
+   "posts": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/sandwich/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/soda": {
+   "label": "soda",
+   "posts": [
+    "The Joy of (Baking) Soda"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/soda/",
+     301
+    ]
+   ]
+  },
+  "/blog/tags/yeast": {
+   "label": "yeast",
+   "posts": [
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda"
+   ],
+   "redirects": [
+    [
+     "/blog/tags/yeast/",
+     301
+    ]
+   ]
+  }
+ }
+}

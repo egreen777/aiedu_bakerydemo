@@ -1,0 +1,942 @@
+{
+ "/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/about/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/bread-circuses/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/desserts-benefits/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/icelandic-baking/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/joy-baking-soda/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/sliced-bread/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/blog/tags/baking": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/dessert": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/fermentation": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/fire": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/grain": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/sandwich": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/soda": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/tags/yeast": {
+  "logo_home": false,
+  "menu": null,
+  "status": 301
+ },
+ "/blog/wild-yeast/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/anadama-bread/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/anpan/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/appam-hoppers/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/arepa/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/bagel/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/baguette-french-stick-french-bread/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/bammy/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/bazin/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/bhakri/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/black-bread/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/breads/bolani/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/contact-us/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/gallery/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/akranes/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/hofn/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/london/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/new-york/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/reykjavik/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ },
+ "/locations/wellington/": {
+  "logo_home": true,
+  "menu": [
+   [
+    "/breads/",
+    "Breads"
+   ],
+   [
+    "/locations/",
+    "Locations"
+   ],
+   [
+    "/blog/",
+    "Blog"
+   ],
+   [
+    "/gallery/",
+    "Gallery"
+   ],
+   [
+    "/contact-us/",
+    "Contact Us"
+   ],
+   [
+    "/about/",
+    "About"
+   ]
+  ],
+  "status": 200
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "index": [
+  "/locations/akranes/",
+  "/locations/new-york/",
+  "/locations/hofn/",
+  "/locations/reykjavik/",
+  "/locations/wellington/",
+  "/locations/london/"
+ ],
+ "pages": {
+  "/locations/akranes/": {
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "This location is currently open",
+   "sun_10": "Sorry, this location is currently closed",
+   "tue_10": "Sorry, this location is currently closed"
+  },
+  "/locations/hofn/": {
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "This location is currently open",
+   "sun_10": "Sorry, this location is currently closed",
+   "tue_10": "Sorry, this location is currently closed"
+  },
+  "/locations/london/": {
+   "hours": [
+    [
+     "MON",
+     "6 a.m. - 8 p.m."
+    ],
+    [
+     "TUES",
+     "5 a.m. - 9 p.m."
+    ],
+    [
+     "WED",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "7 a.m. - 7 p.m."
+    ],
+    [
+     "FRI",
+     "Closed"
+    ],
+    [
+     "SAT",
+     "7 a.m. - 7 p.m."
+    ],
+    [
+     "SUN",
+     "9 a.m. - noon"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "This location is currently open",
+   "sun_10": "This location is currently open",
+   "tue_10": "Sorry, this location is currently closed"
+  },
+  "/locations/new-york/": {
+   "hours": [
+    [
+     "MON",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "8 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "8 a.m. - 8 p.m."
+    ],
+    [
+     "THUR",
+     "8 a.m. - 5 p.m."
+    ],
+    [
+     "FRI",
+     "8 a.m. - 5 p.m."
+    ],
+    [
+     "SAT",
+     "Closed"
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "Sorry, this location is currently closed",
+   "sun_10": "Sorry, this location is currently closed",
+   "tue_10": "Sorry, this location is currently closed"
+  },
+  "/locations/reykjavik/": {
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "This location is currently open",
+   "sun_10": "Sorry, this location is currently closed",
+   "tue_10": "Sorry, this location is currently closed"
+  },
+  "/locations/wellington/": {
+   "hours": [
+    [
+     "MON",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "Closed"
+    ],
+    [
+     "WED",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "7 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "mon_10": "This location is currently open",
+   "mon_23": "Sorry, this location is currently closed",
+   "sat_12": "This location is currently open",
+   "sun_10": "Sorry, this location is currently closed",
+   "tue_10": "Sorry, this location is currently closed"
+  }
+ }
+}

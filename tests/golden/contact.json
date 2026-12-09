@@ -1,0 +1,13 @@
+{
+ "emails_sent": 1,
+ "fields": [
+  "q",
+  "csrfmiddlewaretoken",
+  "subject",
+  "your_name",
+  "your_email",
+  "purpose",
+  "body"
+ ],
+ "thank_you": "Thanks! We've received your message and will get back to you shortly."
+}
