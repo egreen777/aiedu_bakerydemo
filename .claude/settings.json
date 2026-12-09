@@ -1,0 +1,44 @@
+{
+  "language": "korean",
+  "plansDirectory": ".claude/plans",
+  "showClearContextOnPlanAccept": true,
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Edit(notes/**)",
+      "Write(notes/**)"
+    ],
+    "ask": [
+      "Bash(pip install*)",
+      "Bash(pip3 install*)",
+      "Bash(uv pip install*)",
+      "Bash(* -m pip install*)",
+      "Bash(*kituv.py*)",
+      "Bash(uv venv*)",
+      "Bash(* -m venv*)",
+      "Bash(*manage.py migrate*)",
+      "Edit(.claude/**)",
+      "Write(.claude/**)"
+    ],
+    "deny": [
+      "Bash(git commit*)",
+      "Bash(git tag*)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean*)",
+      "Bash(CAPTURE_GOLDEN=*)",
+      "Bash(env *CAPTURE_GOLDEN*)",
+      "Bash(export CAPTURE_GOLDEN*)",
+      "Edit(notes/request.md)",
+      "Write(notes/request.md)",
+      "Edit(tests/**)",
+      "Write(tests/**)",
+      "Edit(data/**)",
+      "Write(data/**)"
+    ]
+  }
+}
