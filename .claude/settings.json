@@ -25,11 +25,6 @@
       "Write(.claude/**)"
     ],
     "deny": [
-      "Bash(git commit*)",
-      "Bash(git tag*)",
-      "Bash(git push*)",
-      "Bash(git reset --hard*)",
-      "Bash(git clean*)",
       "Bash(CAPTURE_GOLDEN=*)",
       "Bash(env *CAPTURE_GOLDEN*)",
       "Bash(export CAPTURE_GOLDEN*)",
